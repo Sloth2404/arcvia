@@ -6,7 +6,17 @@ ARCVIA is a social network for everyone who plays — a library, a diary, review
 
 ## Download
 
-Get the latest Windows installer from **[Releases](https://github.com/SPARTAN2006/arcvia/releases/latest)**.
+### Android
+
+Download **[ARCVIA-0.1.0.apk](https://github.com/Sloth2404/arcvia/releases/download/v0.1.0-android/ARCVIA-0.1.0.apk)** from the [Android release](https://github.com/Sloth2404/arcvia/releases/tag/v0.1.0-android).
+
+- Android 7.0 (API 24) or newer
+- Open the file on your phone, then allow installs from this source when prompted
+- Signed release build, not distributed through Google Play
+
+### Windows
+
+Get the latest Windows installer from **[Releases](https://github.com/Sloth2404/arcvia/releases/latest)**.
 
 The installer is unsigned, so Windows SmartScreen will warn on first run. Choose **More info → Run anyway** to continue.
 
@@ -15,7 +25,7 @@ The installer is unsigned, so Windows SmartScreen will warn on first run. Choose
 This repository hosts ARCVIA release builds only. The application source code is not published here.
 
 - Website: https://arcvia-two.vercel.app
-- Platform: Windows 10 and 11, 64-bit
+- Platforms: Windows 10 and 11 (64-bit), Android 7.0+
 - Catalogue data via IGDB
 
 © 2026 ARCVIA. An independent product concept.
